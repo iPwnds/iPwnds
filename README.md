@@ -43,15 +43,15 @@ certs:       [DataCamp, Korea University, Bloomberg Market Concepts, Yale Financ
 <!--START_SECTION:shipped-->
 | Repo | Last commit | When |
 |:--|:--|:--|
-| [memoize](https://github.com/lumenworksco/-_memoize) | [Update README for the 18.01, 18.335J, 24.241, 6.042J and 6.001 tracks](https://github.com/lumenworksco/-_memoize/commit/8c8127b6133a6c2248f15b95fb964422d893912a) | 14d ago |
-| [Tokn](https://github.com/lumenworksco/-Tokn) | [Add Safari cookie path to setup hint; refresh docs for multi-account](https://github.com/lumenworksco/-Tokn/commit/bf892e57a4e296b45fa25d2bd9788fe2bb81c9ed) | 16d ago |
-| [LexEuropa](https://github.com/lumenworksco/-LexEuropa) | [Recorded-answers mode for the static demo, gallery recording script and…](https://github.com/lumenworksco/-LexEuropa/commit/ec4c798d79f22da1ae2d1029f66a08ca9e3d3f81) | 18d ago |
-| [Lumen-Studio](https://github.com/lumenworksco/_Lumen-Studio) | [Add LexEuropa: header link, hero pill, featured project card, project p…](https://github.com/lumenworksco/_Lumen-Studio/commit/bf0bece3abce3b6832f26bc990d57f01079e8336) | 18d ago |
-| [Feather](https://github.com/lumenworksco/-Feather) | [Changelog: 0.1.9 is released](https://github.com/lumenworksco/-Feather/commit/56c81d49149a7ec68a60208d34dd402df77fcfe9) | 25d ago |
+| [Portfolio](https://github.com/lumenworksco/Portfolio) | [Merge pull request #6 from lumenworksco/fix/terminal-on-touch](https://github.com/lumenworksco/Portfolio/commit/02adaafcc8d1373738f69e06c21d2c201be158a6) | 2h ago |
+| [memoize](https://github.com/lumenworksco/-_memoize) | [Update README for the 18.01, 18.335J, 24.241, 6.042J and 6.001 tracks](https://github.com/lumenworksco/-_memoize/commit/8c8127b6133a6c2248f15b95fb964422d893912a) | 15d ago |
+| [Tokn](https://github.com/lumenworksco/-Tokn) | [Add Safari cookie path to setup hint; refresh docs for multi-account](https://github.com/lumenworksco/-Tokn/commit/bf892e57a4e296b45fa25d2bd9788fe2bb81c9ed) | 17d ago |
+| [LexEuropa](https://github.com/lumenworksco/-LexEuropa) | [Recorded-answers mode for the static demo, gallery recording script and…](https://github.com/lumenworksco/-LexEuropa/commit/ec4c798d79f22da1ae2d1029f66a08ca9e3d3f81) | 19d ago |
+| [Lumen-Studio](https://github.com/lumenworksco/_Lumen-Studio) | [Add LexEuropa: header link, hero pill, featured project card, project p…](https://github.com/lumenworksco/_Lumen-Studio/commit/bf0bece3abce3b6832f26bc990d57f01079e8336) | 19d ago |
 <!--END_SECTION:shipped-->
 
 <!--START_SECTION:updated-->
-<sub>pinned repos, languages and shipped list refresh nightly · last run 29 Nov 2026</sub>
+<sub>pinned repos, languages and shipped list refresh nightly · last run 30 Nov 2026</sub>
 <!--END_SECTION:updated-->
 
 ## 🔗 Find me
