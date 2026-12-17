@@ -50,7 +50,7 @@ certs:       [DataCamp, Korea University, Bloomberg Market Concepts, Yale Financ
 <!--END_SECTION:shipped-->
 
 <!--START_SECTION:updated-->
-<sub>pinned repos, languages and shipped list refresh nightly · last run 16 Dec 2026</sub>
+<sub>pinned repos, languages and shipped list refresh nightly · last run 17 Dec 2026</sub>
 <!--END_SECTION:updated-->
 
 ## 🔗 Find me
