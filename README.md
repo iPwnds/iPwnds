@@ -42,7 +42,7 @@ certs:       [DataCamp, Korea University, Bloomberg Market Concepts, Yale Financ
 <!--START_SECTION:shipped-->
 | Repo | Last commit | When |
 |:--|:--|:--|
-| [Portfolio](https://github.com/lumenworksco/Portfolio) | [Merge pull request #6 from lumenworksco/fix/terminal-on-touch](https://github.com/lumenworksco/Portfolio/commit/02adaafcc8d1373738f69e06c21d2c201be158a6) | 21d ago |
+| [Portfolio](https://github.com/lumenworksco/Portfolio) | [Merge pull request #6 from lumenworksco/fix/terminal-on-touch](https://github.com/lumenworksco/Portfolio/commit/02adaafcc8d1373738f69e06c21d2c201be158a6) | 22d ago |
 | [memoize](https://github.com/lumenworksco/-_memoize) | [Update README for the 18.01, 18.335J, 24.241, 6.042J and 6.001 tracks](https://github.com/lumenworksco/-_memoize/commit/8c8127b6133a6c2248f15b95fb964422d893912a) | 1mo ago |
 | [Tokn](https://github.com/lumenworksco/-Tokn) | [Add Safari cookie path to setup hint; refresh docs for multi-account](https://github.com/lumenworksco/-Tokn/commit/bf892e57a4e296b45fa25d2bd9788fe2bb81c9ed) | 1mo ago |
 | [LexEuropa](https://github.com/lumenworksco/-LexEuropa) | [Recorded-answers mode for the static demo, gallery recording script and…](https://github.com/lumenworksco/-LexEuropa/commit/ec4c798d79f22da1ae2d1029f66a08ca9e3d3f81) | 1mo ago |
@@ -50,7 +50,7 @@ certs:       [DataCamp, Korea University, Bloomberg Market Concepts, Yale Financ
 <!--END_SECTION:shipped-->
 
 <!--START_SECTION:updated-->
-<sub>pinned repos, languages and shipped list refresh nightly · last run 22 Dec 2026</sub>
+<sub>pinned repos, languages and shipped list refresh nightly · last run 23 Dec 2026</sub>
 <!--END_SECTION:updated-->
 
 ## 🔗 Find me
