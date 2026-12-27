@@ -42,15 +42,15 @@ certs:       [DataCamp, Korea University, Bloomberg Market Concepts, Yale Financ
 <!--START_SECTION:shipped-->
 | Repo | Last commit | When |
 |:--|:--|:--|
-| [Project-Silkworm](https://github.com/lumenworksco/-Project-Silkworm) | [Merge pull request #9 from lumenworksco/complete-comparison](https://github.com/lumenworksco/-Project-Silkworm/commit/52e2d1721bec1a0431a9f3e9adb51e7ca17a855e) | 11h ago |
-| [Feather](https://github.com/lumenworksco/-Feather) | [Version 0.1.10: changelog and README for the memory work](https://github.com/lumenworksco/-Feather/commit/8ae5f6026c8f6393e2bd2e06ff486abd63d5380b) | 14h ago |
-| [Portfolio](https://github.com/lumenworksco/Portfolio) | [Merge pull request #6 from lumenworksco/fix/terminal-on-touch](https://github.com/lumenworksco/Portfolio/commit/02adaafcc8d1373738f69e06c21d2c201be158a6) | 25d ago |
+| [Project-Silkworm](https://github.com/lumenworksco/-Project-Silkworm) | [Merge pull request #9 from lumenworksco/complete-comparison](https://github.com/lumenworksco/-Project-Silkworm/commit/52e2d1721bec1a0431a9f3e9adb51e7ca17a855e) | 1d ago |
+| [Feather](https://github.com/lumenworksco/-Feather) | [Version 0.1.10: changelog and README for the memory work](https://github.com/lumenworksco/-Feather/commit/8ae5f6026c8f6393e2bd2e06ff486abd63d5380b) | 1d ago |
+| [Portfolio](https://github.com/lumenworksco/Portfolio) | [Merge pull request #6 from lumenworksco/fix/terminal-on-touch](https://github.com/lumenworksco/Portfolio/commit/02adaafcc8d1373738f69e06c21d2c201be158a6) | 26d ago |
 | [memoize](https://github.com/lumenworksco/-_memoize) | [Update README for the 18.01, 18.335J, 24.241, 6.042J and 6.001 tracks](https://github.com/lumenworksco/-_memoize/commit/8c8127b6133a6c2248f15b95fb964422d893912a) | 1mo ago |
 | [Tokn](https://github.com/lumenworksco/-Tokn) | [Add Safari cookie path to setup hint; refresh docs for multi-account](https://github.com/lumenworksco/-Tokn/commit/bf892e57a4e296b45fa25d2bd9788fe2bb81c9ed) | 1mo ago |
 <!--END_SECTION:shipped-->
 
 <!--START_SECTION:updated-->
-<sub>pinned repos, languages and shipped list refresh nightly · last run 26 Dec 2026</sub>
+<sub>pinned repos, languages and shipped list refresh nightly · last run 27 Dec 2026</sub>
 <!--END_SECTION:updated-->
 
 ## 🔗 Find me
