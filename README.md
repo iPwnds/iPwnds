@@ -32,6 +32,7 @@ certs:       [DataCamp, Korea University, Bloomberg Market Concepts, Yale Financ
 |:--|:--|:--|
 | [**Velox**](https://github.com/lumenworksco/-Velox) | Velox (formerly AlphaFlow): terminal-native autonomous equity trading system on Alpaca. 6… | Python |
 | [**LexEuropa**](https://github.com/lumenworksco/-LexEuropa) | Open-model AI legal research for EU law: hybrid retrieval over 81 EU instruments, a LoRA-… | Python |
+| [**CalmCampus**](https://github.com/CalmCampus-FV/CalmCampus) | CalmCampus iOS app: a weekly wellbeing check-in for university students, in English, Fren… | Swift |
 | [**CalmWeb**](https://github.com/CalmCampus-FV/CalmWeb) | Website for CalmCampus, a student prototype for a weekly wellbeing check-in for students … | TypeScript |
 | [**Feather**](https://github.com/lumenworksco/-Feather) | A small, native macOS browser on WebKit: sidebar tabs, tab groups, split view, pinned tab… | Swift |
 | [**Project-Silkworm**](https://github.com/lumenworksco/-Project-Silkworm) | Automated pipeline that generates a growing DPO preference dataset (chosen/rejected pairs… | Python |
@@ -42,15 +43,15 @@ certs:       [DataCamp, Korea University, Bloomberg Market Concepts, Yale Financ
 <!--START_SECTION:shipped-->
 | Repo | Last commit | When |
 |:--|:--|:--|
-| [Project-Silkworm](https://github.com/lumenworksco/-Project-Silkworm) | [Merge pull request #9 from lumenworksco/complete-comparison](https://github.com/lumenworksco/-Project-Silkworm/commit/52e2d1721bec1a0431a9f3e9adb51e7ca17a855e) | 2d ago |
-| [Feather](https://github.com/lumenworksco/-Feather) | [Version 0.1.10: changelog and README for the memory work](https://github.com/lumenworksco/-Feather/commit/8ae5f6026c8f6393e2bd2e06ff486abd63d5380b) | 2d ago |
-| [Portfolio](https://github.com/lumenworksco/Portfolio) | [Merge pull request #6 from lumenworksco/fix/terminal-on-touch](https://github.com/lumenworksco/Portfolio/commit/02adaafcc8d1373738f69e06c21d2c201be158a6) | 27d ago |
+| [Project-Silkworm](https://github.com/lumenworksco/-Project-Silkworm) | [Merge pull request #9 from lumenworksco/complete-comparison](https://github.com/lumenworksco/-Project-Silkworm/commit/52e2d1721bec1a0431a9f3e9adb51e7ca17a855e) | 3d ago |
+| [Feather](https://github.com/lumenworksco/-Feather) | [Version 0.1.10: changelog and README for the memory work](https://github.com/lumenworksco/-Feather/commit/8ae5f6026c8f6393e2bd2e06ff486abd63d5380b) | 3d ago |
+| [Portfolio](https://github.com/lumenworksco/Portfolio) | [Merge pull request #6 from lumenworksco/fix/terminal-on-touch](https://github.com/lumenworksco/Portfolio/commit/02adaafcc8d1373738f69e06c21d2c201be158a6) | 28d ago |
 | [memoize](https://github.com/lumenworksco/-_memoize) | [Update README for the 18.01, 18.335J, 24.241, 6.042J and 6.001 tracks](https://github.com/lumenworksco/-_memoize/commit/8c8127b6133a6c2248f15b95fb964422d893912a) | 1mo ago |
 | [Tokn](https://github.com/lumenworksco/-Tokn) | [Add Safari cookie path to setup hint; refresh docs for multi-account](https://github.com/lumenworksco/-Tokn/commit/bf892e57a4e296b45fa25d2bd9788fe2bb81c9ed) | 1mo ago |
 <!--END_SECTION:shipped-->
 
 <!--START_SECTION:updated-->
-<sub>pinned repos, languages and shipped list refresh nightly · last run 28 Dec 2026</sub>
+<sub>pinned repos, languages and shipped list refresh nightly · last run 29 Dec 2026</sub>
 <!--END_SECTION:updated-->
 
 ## 🔗 Find me
